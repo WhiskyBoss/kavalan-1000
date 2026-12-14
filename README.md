@@ -1,8 +1,8 @@
 # 第 1000 個網站 Kavalan 1000
 
-Kavalan-Whisky 的第 1,000 個網站：千站星系 + 全部 1,000 站可搜尋索引，單一自包含 `index.html`（零外部相依，zh-Hant UI，離線可用）。
+WhiskyBoss 的第 1,000 個網站：千站星系 + 全部 1,000 站可搜尋索引，單一自包含 `index.html`（零外部相依，zh-Hant UI，離線可用）。
 
-Live: https://kavalan-whisky.github.io/kavalan-1000/
+Live: https://whiskyboss.github.io/kavalan-1000/
 
 ## Features
 - Hero 動畫計數器 0 → 1,000，載入自動紙花（canvas confetti，無函式庫）＋按鈕再放一次
